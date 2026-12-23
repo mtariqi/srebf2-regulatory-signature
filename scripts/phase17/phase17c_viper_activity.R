@@ -1,4 +1,11 @@
 #!/usr/bin/env Rscript
+# ==============================================================================
+# Project     : srebf2-regulatory-signature
+# File        : scripts/phase17/phase17c_viper_activity.R
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
 
 # Phase 17C: contrast-level DoRothEA/VIPER analysis
 # Signed DESeq2 Wald statistics: KO versus WT, depletion

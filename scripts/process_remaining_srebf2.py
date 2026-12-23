@@ -1,11 +1,10 @@
 #!/usr/bin/env python3
 # ==============================================================================
-# Project     : Chromatin-state context of SREBF2 knockout-responsive genes in HeLa cells: an exploratory integrative epigenomic analysis
+# Project     : srebf2-regulatory-signature
 # File        : scripts/process_remaining_srebf2.py
-# Purpose     : Run from the project root in the srebf2-rnaseq environment
-# Author      : Md Tariqul Islam
-# Institution : Northeastern University | Bioinformatics Department
-# License     : MIT (see LICENSE)
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
 # ==============================================================================
 
 """Run from the project root in the srebf2-rnaseq environment.

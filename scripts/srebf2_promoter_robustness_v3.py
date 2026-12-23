@@ -1,12 +1,10 @@
 #!/usr/bin/env python3
 # ==============================================================================
-# Project     : Chromatin-state context of SREBF2 knockout-responsive genes in HeLa cells: an exploratory integrative epigenomic analysis
+# Project     : srebf2-regulatory-signature
 # File        : scripts/srebf2_promoter_robustness_v3.py
-# Purpose     : Sensitivity audit of SREBF2 promoter-signal association; never modifies
-#               v1/v2
-# Author      : Md Tariqul Islam
-# Institution : Northeastern University | Bioinformatics Department
-# License     : MIT (see LICENSE)
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
 # ==============================================================================
 
 """Sensitivity audit of SREBF2 promoter-signal association; never modifies v1/v2."""

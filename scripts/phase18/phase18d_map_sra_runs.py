@@ -1,4 +1,12 @@
 #!/usr/bin/env python3
+# ==============================================================================
+# Project     : srebf2-regulatory-signature
+# File        : scripts/phase18/phase18d_map_sra_runs.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 import csv
 import io
 import json

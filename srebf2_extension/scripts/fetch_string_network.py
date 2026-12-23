@@ -1,4 +1,12 @@
 #!/usr/bin/env python3
+# ==============================================================================
+# Project     : srebf2-regulatory-signature
+# File        : srebf2_extension/scripts/fetch_string_network.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 """Retrieve actual STRING v-current associations for five named Homo sapiens genes.
 Requires internet on the user's machine; fails rather than fabricating edges.
 Record retrieval date, API URL, and downloaded raw response alongside analysis."""

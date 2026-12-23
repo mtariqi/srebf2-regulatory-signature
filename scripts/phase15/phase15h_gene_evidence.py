@@ -1,4 +1,12 @@
 #!/usr/bin/env python3
+# ==============================================================================
+# Project     : srebf2-regulatory-signature
+# File        : scripts/phase15/phase15h_gene_evidence.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 """Build a gene-level evidence table from frozen SREBF2 analyses."""
 
 from pathlib import Path

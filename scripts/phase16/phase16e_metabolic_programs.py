@@ -1,5 +1,13 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# ==============================================================================
+# Project     : srebf2-regulatory-signature
+# File        : scripts/phase16/phase16e_metabolic_programs.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 """
 SREBF2 Regulatory Signature — Phase 16E
 =======================================

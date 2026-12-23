@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : srebf2-regulatory-signature
+# File        : scripts/phase16/phase16_utils.R
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 # Phase 16 shared helpers. Require explicit input provenance and fail closed.
 options(stringsAsFactors=FALSE)
 core_genes <- c('TM7SF2','CYP51A1','MSMO1','SQLE','FDFT1','HSD17B7',

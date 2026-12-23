@@ -1,11 +1,10 @@
 #!/usr/bin/env python3
 # ==============================================================================
-# Project     : Chromatin-state context of SREBF2 knockout-responsive genes in HeLa cells: an exploratory integrative epigenomic analysis
+# Project     : srebf2-regulatory-signature
 # File        : scripts/phase12/quantify_hela_regulatory_signal.py
-# Purpose     : Quantify continuous HeLa ChIP-seq bigWig signals over GENCODE v47 genes
-# Author      : Md Tariqul Islam
-# Institution : Northeastern University | Bioinformatics Department
-# License     : MIT (see LICENSE)
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
 # ==============================================================================
 
 """Quantify continuous HeLa ChIP-seq bigWig signals over GENCODE v47 genes."""

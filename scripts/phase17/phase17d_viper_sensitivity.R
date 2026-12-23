@@ -1,4 +1,11 @@
 #!/usr/bin/env Rscript
+# ==============================================================================
+# Project     : srebf2-regulatory-signature
+# File        : scripts/phase17/phase17d_viper_sensitivity.R
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
 
 lib <- path.expand("~/R/srebf2-phase17-library")
 stopifnot(dir.exists(lib))

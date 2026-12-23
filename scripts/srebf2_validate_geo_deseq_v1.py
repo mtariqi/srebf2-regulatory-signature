@@ -1,12 +1,10 @@
 #!/usr/bin/env python3
 # ==============================================================================
-# Project     : Chromatin-state context of SREBF2 knockout-responsive genes in HeLa cells: an exploratory integrative epigenomic analysis
+# Project     : srebf2-regulatory-signature
 # File        : scripts/srebf2_validate_geo_deseq_v1.py
-# Purpose     : Frozen SREBF2 signature concordance in GEO GSE271000 processed DESeq2
-#               contrasts
-# Author      : Md Tariqul Islam
-# Institution : Northeastern University | Bioinformatics Department
-# License     : MIT (see LICENSE)
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
 # ==============================================================================
 
 """Frozen SREBF2 signature concordance in GEO GSE271000 processed DESeq2 contrasts."""

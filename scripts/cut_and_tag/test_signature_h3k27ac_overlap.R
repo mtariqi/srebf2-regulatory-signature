@@ -1,13 +1,11 @@
 #!/usr/bin/env Rscript
 # ==============================================================================
-# Project     : Chromatin-state context of SREBF2 knockout-responsive genes in HeLa cells: an exploratory integrative epigenomic analysis
+# Project     : srebf2-regulatory-signature
 # File        : scripts/cut_and_tag/test_signature_h3k27ac_overlap.R
-# Purpose     : Run test signature h3k27ac overlap analysis
-# Author      : Md Tariqul Islam
-# Institution : Northeastern University | Bioinformatics Department
-# License     : MIT (see LICENSE)
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
 # ==============================================================================
-
 
 input <- "results/cut_and_tag/integration/SREBF2_SIGNATURE_H3K27ac_INTEGRATED.tsv"
 

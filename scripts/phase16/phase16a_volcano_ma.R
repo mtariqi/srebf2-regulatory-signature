@@ -1,4 +1,12 @@
 #!/usr/bin/env Rscript
+# ==============================================================================
+# Project     : srebf2-regulatory-signature
+# File        : scripts/phase16/phase16a_volcano_ma.R
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 # Validated all-12 DESeq2 primary cholesterol-depletion contrast; no invented values.
 suppressPackageStartupMessages({library(ggplot2); library(ggrepel); library(patchwork)})
 args <- commandArgs(trailingOnly=TRUE)

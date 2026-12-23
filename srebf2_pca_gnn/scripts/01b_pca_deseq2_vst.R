@@ -1,4 +1,12 @@
 #!/usr/bin/env Rscript
+# ==============================================================================
+# Project     : srebf2-regulatory-signature
+# File        : srebf2_pca_gnn/scripts/01b_pca_deseq2_vst.R
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 # Recommended PCA: DESeq2 blind VST for sample-level QC, not inference.
 suppressPackageStartupMessages({library(DESeq2)})
 a <- commandArgs(trailingOnly=TRUE)

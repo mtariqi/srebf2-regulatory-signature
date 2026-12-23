@@ -1,4 +1,12 @@
 #!/usr/bin/env python3
+# ==============================================================================
+# Project     : srebf2-regulatory-signature
+# File        : srebf2_extension/scripts/check_peak_overlap.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 """Strand-aware promoter interval overlaps for BED narrowPeak and hg38 gene TSS.
 Input TSS TSV: gene,chrom,tss,strand (tss=1-based). Peak BED: 0-based half-open.
 Does not assume peaks are matched to experimental KO and never infers causality."""
