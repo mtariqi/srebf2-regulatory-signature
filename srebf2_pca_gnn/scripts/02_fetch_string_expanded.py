@@ -1,4 +1,12 @@
 #!/usr/bin/env python3
+# ==============================================================================
+# Project     : srebf2-regulatory-signature
+# File        : srebf2_pca_gnn/scripts/02_fetch_string_expanded.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 """Download human STRING association network using 12 SREBF2 sterol-core seeds + neighbors."""
 import argparse,datetime,json
 from pathlib import Path

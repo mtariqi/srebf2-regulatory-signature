@@ -1,10 +1,9 @@
 # ==============================================================================
-# Project     : Chromatin-state context of SREBF2 knockout-responsive genes in HeLa cells: an exploratory integrative epigenomic analysis
+# Project     : srebf2-regulatory-signature
 # File        : scripts/validate_pilot_pairs.py
-# Purpose     : Run validate pilot pairs analysis
-# Author      : Md Tariqul Islam
-# Institution : Northeastern University | Bioinformatics Department
-# License     : MIT (see LICENSE)
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
 # ==============================================================================
 
 cd ~/srebf2-regulatory-signature

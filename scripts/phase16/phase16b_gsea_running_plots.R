@@ -1,4 +1,12 @@
 #!/usr/bin/env Rscript
+# ==============================================================================
+# Project     : srebf2-regulatory-signature
+# File        : scripts/phase16/phase16b_gsea_running_plots.R
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 # True GSEA running-score plots using exactly the stored Phase15E geneList and geneSets.
 # Optional --eps0 reruns fgseaMultilevel over the same GO/Reactome pathway families.
 suppressPackageStartupMessages({library(ggplot2);library(fgsea);library(patchwork)})

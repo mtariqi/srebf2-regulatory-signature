@@ -1,4 +1,12 @@
 #!/usr/bin/env bash
+# ==============================================================================
+# Project     : srebf2-regulatory-signature
+# File        : scripts/workflow/validate_singularity_phase12.sh
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 set -Eeuo pipefail
 
 PROJECT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"

@@ -1,4 +1,12 @@
 #!/usr/bin/env python3
+# ==============================================================================
+# Project     : srebf2-regulatory-signature
+# File        : srebf2_pca_gnn/scripts/03_gnn_string_autoencoder.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 """Exploratory GCN graph autoencoder predicting *withheld STRING associations*.
 
 Uses only training-graph topology + a frozen seed-gene indicator. No claim of

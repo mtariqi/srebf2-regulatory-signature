@@ -1,4 +1,12 @@
 #!/usr/bin/env Rscript
+# ==============================================================================
+# Project     : srebf2-regulatory-signature
+# File        : scripts/phase16/phase16c_sterol_heatmap.R
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 # Real count matrix -> DESeq2 VST -> row Z scores; never treat raw counts as normalized.
 suppressPackageStartupMessages({library(DESeq2); library(pheatmap); library(RColorBrewer)})
 args <- commandArgs(trailingOnly=TRUE)

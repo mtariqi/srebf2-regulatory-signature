@@ -1,11 +1,10 @@
 #!/usr/bin/env python3
 # ==============================================================================
-# Project     : Chromatin-state context of SREBF2 knockout-responsive genes in HeLa cells: an exploratory integrative epigenomic analysis
+# Project     : srebf2-regulatory-signature
 # File        : scripts/phase14/phase14a1_model_audit.py
-# Purpose     : Phase 14A.1: numerical audit of frozen Phase 13H models
-# Author      : Md Tariqul Islam
-# Institution : Northeastern University | Bioinformatics Department
-# License     : MIT (see LICENSE)
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
 # ==============================================================================
 
 """Phase 14A.1: numerical audit of frozen Phase 13H models."""

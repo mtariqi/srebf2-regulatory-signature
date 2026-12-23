@@ -1,13 +1,11 @@
 #!/usr/bin/env Rscript
 # ==============================================================================
-# Project     : Chromatin-state context of SREBF2 knockout-responsive genes in HeLa cells: an exploratory integrative epigenomic analysis
+# Project     : srebf2-regulatory-signature
 # File        : scripts/cut_and_tag/phase11_interaction_direction.R
-# Purpose     : Phase 11: Expression interaction and direction-specific
-# Author      : Md Tariqul Islam
-# Institution : Northeastern University | Bioinformatics Department
-# License     : MIT (see LICENSE)
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
 # ==============================================================================
-
 
 # Phase 11: Expression interaction and direction-specific
 # H3K27ac enrichment in the SREBF2 signature.

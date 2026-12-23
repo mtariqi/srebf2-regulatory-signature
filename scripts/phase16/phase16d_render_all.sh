@@ -1,4 +1,12 @@
 #!/usr/bin/env bash
+# ==============================================================================
+# Project     : srebf2-regulatory-signature
+# File        : scripts/phase16/phase16d_render_all.sh
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 set -euo pipefail
 cd "$(dirname "$0")/../.."
 mkdir -p results/phase16/figures results/phase16/tables

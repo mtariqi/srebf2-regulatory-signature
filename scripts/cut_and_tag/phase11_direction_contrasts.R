@@ -1,13 +1,11 @@
 #!/usr/bin/env Rscript
 # ==============================================================================
-# Project     : Chromatin-state context of SREBF2 knockout-responsive genes in HeLa cells: an exploratory integrative epigenomic analysis
+# Project     : srebf2-regulatory-signature
 # File        : scripts/cut_and_tag/phase11_direction_contrasts.R
-# Purpose     : Run phase11 direction contrasts analysis
-# Author      : Md Tariqul Islam
-# Institution : Northeastern University | Bioinformatics Department
-# License     : MIT (see LICENSE)
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
 # ==============================================================================
-
 
 input <- "results/cut_and_tag/integration/SREBF2_RNASEQ_H3K27ac_BACKGROUND.tsv"
 bed_file <- "data/processed/cut_and_tag/annotation/gencode_v47_gene_bodies.bed"

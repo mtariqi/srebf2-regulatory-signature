@@ -1,4 +1,12 @@
 #!/usr/bin/env python3
+# ==============================================================================
+# Project     : srebf2-regulatory-signature
+# File        : srebf2_extension/scripts/build_three_figures.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 """Make three provenance-aware evidence figures from TSV inputs.
 No dataset/peak/network calls are invented; blanks are explicitly pending.
 Requires pandas, matplotlib, numpy, networkx (only for PPI)."""

@@ -1,4 +1,12 @@
 #!/usr/bin/env python3
+# ==============================================================================
+# Project     : srebf2-regulatory-signature
+# File        : srebf2_extension/scripts/validate_external.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 """QC and concordance summary for one contrast per external RNA-seq dataset.
 Input table from re-run DESeq2: dataset,contrast,gene,log2FC,padj.
 Does not substitute statin-treated cells for SREBF2 genetic perturbation."""

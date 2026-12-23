@@ -1,4 +1,12 @@
 #!/usr/bin/env python3
+# ==============================================================================
+# Project     : srebf2-regulatory-signature
+# File        : srebf2_extension/scripts/merge_occupancy_calls.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 """Update verified target-overlap statuses from one or more check_peak_overlap outputs.
 Each --mapping is LABEL=FILE, where LABEL is a column in occupancy_targets.tsv.
 Do not call 'no_overlap' for genes absent from the input gene list."""
